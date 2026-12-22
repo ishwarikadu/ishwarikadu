@@ -12,6 +12,4 @@ Hi, I'm Ish <br>Final-year CSE student who likes building secure, practical syst
 ![](https://streak-stats.demolab.com/?user=ishwarikadu&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ishwarikadu&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=ishwarikadu&icon=2&color=3)](https://visitcount.itsvg.in)
 
