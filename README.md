@@ -13,12 +13,18 @@ Hi, I'm Ish <br>Final-year CSE student who likes building secure, practical syst
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ishwarikadu&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 
+## Contribution Snake
+
 <picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/dist/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/dist/github-snake.svg" />
-  <img alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/dist/github-snake.svg" />
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/ishwarikadu/ishwarikadu/output/github-snake-dark.svg" />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/ishwarikadu/ishwarikadu/output/github-snake.svg" />
+  <img
+    alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/ishwarikadu/ishwarikadu/output/github-snake.svg" />
 </picture>
+
 
