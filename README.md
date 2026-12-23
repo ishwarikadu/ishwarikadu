@@ -14,7 +14,7 @@ Hi, I'm Ish <br>Final-year CSE student who likes building secure, practical syst
 
 
 
-<h3>🐍 Contribution Snake</h3>
+<h3>Contribution Snake</h3>
 
 <picture>
   <source
