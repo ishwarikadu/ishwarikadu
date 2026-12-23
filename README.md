@@ -13,7 +13,8 @@ Hi, I'm Ish <br>Final-year CSE student who likes building secure, practical syst
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ishwarikadu&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 
-## Contribution Snake
+
+<h3>🐍 Contribution Snake</h3>
 
 <picture>
   <source
@@ -26,5 +27,4 @@ Hi, I'm Ish <br>Final-year CSE student who likes building secure, practical syst
     alt="GitHub Contribution Snake"
     src="https://raw.githubusercontent.com/ishwarikadu/ishwarikadu/output/github-snake.svg" />
 </picture>
-
 
